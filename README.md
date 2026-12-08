@@ -3,15 +3,16 @@
 Chemistry student at **IZTECH** who codes. I work where chemistry meets data: quantum-chemical calculations, chemometrics, and machine learning in Python.
 
 ### 🧪 What I work with
-- **Computational chemistry:** DFT calculations with Gaussian (conformational analysis, intramolecular hydrogen bonding)
-- **Chemometrics:** PCA and multivariate analysis with Minitab
+- **Computational chemistry:** Gaussian calculations with HF, DFT and TD-DFT (conformational analysis, hydrogen bonding, excited states, reaction pathways)
+- **Chemometrics:** PCA, multivariate analysis and design of experiments with Minitab
 - **Machine learning:** Python, pandas, scikit-learn, Jupyter
 - **LLMs:** structured prompt design with Guidance and the OpenAI API
 
 ### 📌 Featured projects
 | Project | What it is |
 |---|---|
-| [dmpd-conformation-dft](https://github.com/Lumonious/dmpd-conformation-dft) | DFT study of the structure, conformers and intramolecular H-bonding of 4,4-dimethyl-1-phenylpentane-1,3-dione, compared with benzoylacetone and DMHD |
+| [dmpd-conformational-analysis](https://github.com/Lumonious/dmpd-conformational-analysis) | Conformers and intramolecular H-bonding of 4,4-dimethyl-1-phenylpentane-1,3-dione (HF/6-311G), compared with benzoylacetone and DMHD |
+| [Polar_Solvent_Mechanism](https://github.com/Lumonious/Polar_Solvent_Mechanism) | TD-DFT study of the dual fluorescence of DMABN in polar solvents |
 | [chemometrics-wine-biodiesel](https://github.com/Lumonious/chemometrics-wine-biodiesel) | Chemometrics projects: PCA classification of wines by region and a biodiesel dataset analysis |
 | [heart-disease-prediction](https://github.com/Lumonious/heart-disease-prediction) | ML model that predicts heart disease from clinical data (UCI dataset) |
 | [network-intrusion-detection-unsw-nb15](https://github.com/Lumonious/network-intrusion-detection-unsw-nb15) | Cyber-attack detection on network traffic with the UNSW-NB15 dataset |
